@@ -9,11 +9,16 @@ export function Footer() {
           <div className="md:col-span-6">
             <a
               href="#top"
-              className="font-display text-xl font-bold tracking-tight text-white"
+              className="inline-block focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 rounded-sm"
+              aria-label={BRAND.name}
             >
-              {BRAND.name}
+              <img
+                src={BRAND.logoFull}
+                alt="Weave Kiran — AI-Powered Fabric Inspection"
+                className="h-24 w-auto rounded-sm border border-slate-800/80 bg-[#020c15] p-2"
+              />
             </a>
-            <p className="mt-3 text-sm font-medium text-slate-200">{BRAND.footerSub}</p>
+            <p className="mt-4 text-sm font-medium text-slate-200">{BRAND.footerSub}</p>
             <p className="mt-1.5 text-sm italic text-slate-400">{BRAND.footerTagline}</p>
             <p className="mt-4 text-xs font-mono text-sky-400">{BRAND.coreMessage}</p>
           </div>

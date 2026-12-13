@@ -52,6 +52,8 @@ export const BRAND = {
   footerTagline: 'Smarter Inspection. Better Quality. Stronger Textile Manufacturing.',
   footerSub: 'AI-Powered Automated Fabric Defect Detection.',
   copyrightYear: 2026,
+  logoMark: '/assets/weavekiran-mark.png',
+  logoFull: '/assets/weavekiran-logo.png',
 };
 
 export const CONTACT = {
@@ -283,19 +285,20 @@ export const CURRENT_GOALS = [
 export const ACHIEVEMENTS: AchievementItem[] = [
   {
     index: '01',
-    title: 'AI Fabric Defect Detection Hackathon',
+    title: 'Google Startup Buildathon',
     category: 'Competition Recognition',
     highlights: [
-      '3rd Overall Position.',
-      '1st Position in Textile Domain.',
+      'Selected among the Top 10 startups across Rajasthan.',
+      'Participation and innovation recognition for developing Weave Kiran, an AI-powered fabric defect detection solution.',
     ],
   },
   {
     index: '02',
-    title: 'Sangam i-TBI – Udbhavan 3.0',
+    title: 'IQTSX 2026 – Sanrachna',
     category: 'Innovation & Startup Ecosystem',
     highlights: [
-      'Participation in the innovation and startup ecosystem.',
+      'Selected among the Top 15 startups across India for the Final Round of Sanrachna 2026.',
+      'Venue: Yashobhoomi, New Delhi.',
     ],
   },
   {
@@ -303,7 +306,8 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     title: 'Bharat Pitchathon 5.0 – Headstart Jaipur',
     category: 'Startup Pitch Programme',
     highlights: [
-      'Selected for the pitchathon programme.',
+      'Selected among the Top 10 startups across Jaipur, showcasing Weave Kiran as an emerging textile technology innovation.',
+      'Received special recognition from the Head of Headstart Jaipur.',
     ],
   },
   {

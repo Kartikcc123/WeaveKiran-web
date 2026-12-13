@@ -21,12 +21,17 @@ export function Header({ onPartnerClick }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 bg-white border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Single text element wordmark */}
+        {/* Zone 1: Brand mark and wordmark */}
         <a
           href="#top"
-          className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
+          className="inline-flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
         >
-          {BRAND.name}
+          <img
+            src={BRAND.logoMark}
+            alt="Weave Kiran logo"
+            className="h-9 w-9 rounded-sm object-cover shrink-0"
+          />
+          <span>{BRAND.name}</span>
         </a>
 
         {/* Zone 2: 5 concise single-line navigation links */}
