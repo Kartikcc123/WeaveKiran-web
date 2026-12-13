@@ -1,0 +1,6 @@
+{
+  "name": "Weave Kiran",
+  "description": "AI-Powered Automated Fabric Defect Detection System transforming traditional manual fabric inspection into intelligent quality control for textile manufacturers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
